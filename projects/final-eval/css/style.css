@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: "Oswald", sans-serif;
+}
+img {
+    width: 100%;
+    object-fit: cover;
+}
+.single-column {
+    text-align: center;
+    width: 80%;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.below {
+    text-align: center;
+}
+header {
+    background-color: #000000;
+    color: white;
+    padding: 25px 0px;
+    text-align: center;
+    
+}
+.teams {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+.btn {
+    border: 1px solid #0c43ce;
+    border-radius: 10px;
+    padding: 12px 24px;
+    text-decoration: none;
+    background-color: #0c43ce;
+    color: #fff;
+    display: inline-block;
+}
+.call {
+    text-align: center;
+}
+.number {
+    text-decoration: none;
+}
