@@ -4,6 +4,7 @@
 body {
     margin: 0px;
     font-family: sans-serif;
+    background-color: black;
 }
 img {
     width: 100%;
@@ -37,4 +38,15 @@ img {
 
 .cropped-grid-gallery img {
     width: 100%;
+}
+nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 10px 10vw;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
 }
