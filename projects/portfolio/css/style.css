@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+img {
+    width: 100%;
+    object-fit: cover;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    padding: 10px 10vw;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav .btn {
+    background-color: white;
+    color: #111;
+    padding: 12px 24px;
+    border-radius: 24px;
+    margin: auto;
+}
+#mainnav {
+    background-color: #111;
+}
+.sc {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0px auto;
+}
+
+.centered-hero {
+    background-image: 
+        url("../images/jim-portfolio/hi-res/urban-hi-res-3q76.jpg");
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.btn {
+    color: white;
+}
+.cropped-grid-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 24px;
+}
+
+.cropped-grid-gallery img {
+    width: 100%;
+}
+.card {
+    border: 10px solid black;
+    padding: 50px;
+    text-align: center;
+    margin: 36px 0px;
+}
+
+.card a {
+    color: black;
+}
+
+#card-container,
+#s2 {
+    display: flex;
+    gap: 36px;
+}
+.card h2 {
+    font-size: 36px;
+    margin: 0px;
+}
+.card p {
+    margin: 24px 0px 0px;
+    font-size: 24px;
+}
+.sc {
+    justify-content: center;
+}
